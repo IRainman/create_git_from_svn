@@ -1,2 +1,3 @@
-HedgehogInTheFog = solomin <solomin@sbtcom.ru>
-VisualSVN Server = solomin <solomin@sbtcom.ru>
+Elle = HedgehogInTheCPP <a.rainman@gmail.com>
+Rainman = HedgehogInTheCPP <a.rainman@gmail.com>
+VisualSVN Server = HedgehogInTheCPP <a.rainman@gmail.com>

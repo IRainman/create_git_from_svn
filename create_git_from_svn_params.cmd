@@ -3,10 +3,10 @@
 rem The parameters of the original SVN server:
 
 rem SVN/HTTP(S) server URL:
-set GIT_FROM_SVN_PARAMS_SVN_SERVER_PATH=https://solomin.sbt.lan/svn/Platform
+set GIT_FROM_SVN_PARAMS_SVN_SERVER_PATH=https://studio2000.xyz:8443/svn/TPLTM/Lab1/Calc
 
 rem Name of local folder with Git repository:
-set GIT_FROM_SVN_PARAMS_LOCAL_PROJECT_FOLDER_NAME=Platforma
+set GIT_FROM_SVN_PARAMS_LOCAL_PROJECT_FOLDER_NAME=Calc
 
 rem The structure of the original SVN repository.
 rem You need to write parameters without quotes.
@@ -20,7 +20,7 @@ set GIT_FROM_SVN_PARAMS_STRUCTURE=
 
 rem Username for fetch data from SVN repository.
 rem User must have read permissions on the SVN repository.
-set GIT_FROM_SVN_PARAMS_SVN_USERNAME=HedgehogInTheFog
+set GIT_FROM_SVN_PARAMS_SVN_USERNAME=Elle
 
 rem A file that contains the mapping of author names in SVN to author names in Git.
 set GIT_FROM_SVN_PARAMS_AUTHORS=create_git_from_svn_authors.txt
@@ -31,10 +31,10 @@ set GIT_FROM_SVN_PARAMS_AUTHORS=create_git_from_svn_authors.txt
 rem The parameters of the target Git server:
 
 rem Git/HTTP(S) server URL:
-set GIT_FROM_SVN_PARAMS_GIT_SERVER_PATH=http://git.sbtcom.ru:3000/solomin/Platforma.git
+set GIT_FROM_SVN_PARAMS_GIT_SERVER_PATH=https://github.com/IRainman/Calc.git
 
 rem User name for push to Git repository:
-set GIT_FROM_SVN_PARAMS_GIT_USER=solomin
+set GIT_FROM_SVN_PARAMS_GIT_USER=HedgehogInTheCPP
 
 rem User Email for push to Git repository:
-set GIT_FROM_SVN_PARAMS_GIT_USER_MAIL=solomin@sbtcom.ru
+set GIT_FROM_SVN_PARAMS_GIT_USER_MAIL=a.rainman@gmail.com
